@@ -9,32 +9,41 @@ To get started as an user with Quest-Buddy, follow these steps:
 🎯. Explore the app, learn tutorials and quest! <br>
 💪. Improve both your skills in-game and irl. <br><br>
  
-To get started as an coder with Quest-Buddy, reed the Documentation section.
+To get started as an coder with Quest-Buddy, reed the Documentation and Contributing section.
 
 ## Features
 Quest-Buddy includes the following features:
 
-[Feature 1]
-[Feature 2]
-[Feature 3]
+* A first and complete User Journey to discover the app and do Push-ups through a fully functional quest (currently our first and only),<br>
+* A shop to explore that allow you to change your skin in game,<br>
+* A dynamic skill chart to evaluate your current level.<br>
+
+Here are the in-coming features : 
+
+* A trophy section to collect trophies as you advance in the game,<br>
+* A ranking of all user to challenge your friends and reach god-tier rank,<br>
+* A Power section with abilities unlocked by reaching a specific level on skills. Powers are real-life powers you can do once you unlock them. <br>
+* A shit load of new quests,<br>
+* More skins and quests on the shop.<br><br>
 
 ## Documentation
-Detailed documentation for Quest-Buddy can be found [here/in the docs directory]. This includes information on:
+Detailed documentation for Quest-Buddy can be found in the docs directory. This includes information on:
 
-[API documentation]
-[Configuration options]
-[Usage examples]
+* API documentation <br>
+* Usage examples <br>
+* Write your own quest or skin <br><br>
 
 ## Contributing
 We welcome contributions to Quest-Buddy! If you'd like to contribute, please follow these guidelines:
 
-[Submitting bug reports]
-[Requesting features]
-[Contributing code]
+* Submitting bug reports <br>
+* Requesting features <br>
+* Contributing code <br>
+* Contributing art <br><br>
 
 ## Credits
 Quest-Buddy would not be possible without the following people:
 
-[Contributor 1]
-[Contributor 2]
-[Contributor 3]
+* Tim & Arthas 💚 <br>
+* Staff and alumni at Le Wagon Bordeaux <br>
+* Alexandre and Valentin, my favorite #1034 Team! <br><br>
