@@ -30,8 +30,8 @@ Here are the in-coming features :
 Detailed documentation for Quest-Buddy can be found [here](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation). This includes information on:
 
 * [API documentation](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#API) <br>
-* [Usage](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#Usage) examples <br>
-* Write your own [quest](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#contribute-to-quest-buddy) or skin <br><br>
+* [Usage examples](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#Usage) <br>
+* Write your own [quest](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#quest) or [skin](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#skin) <br><br>
 
 ## Contributing
 We welcome contributions to Quest-Buddy! If you'd like to contribute, please follow these guidelines:
