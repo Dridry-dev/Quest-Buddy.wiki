@@ -27,11 +27,11 @@ Here are the in-coming features :
 * More skins and quests on the shop.<br><br>
 
 ## Documentation
-Detailed documentation for Quest-Buddy can be found [here](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation/Make-your-quest). This includes information on:
+Detailed documentation for Quest-Buddy can be found [here](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation). This includes information on:
 
-* API documentation <br>
-* Usage examples <br>
-* Write your own quest or skin <br><br>
+* [API documentation](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#API) <br>
+* [Usage](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#Usage) examples <br>
+* Write your own [quest](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation#contribute-to-quest-buddy) or skin <br><br>
 
 ## Contributing
 We welcome contributions to Quest-Buddy! If you'd like to contribute, please follow these guidelines:
