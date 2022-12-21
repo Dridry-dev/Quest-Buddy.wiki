@@ -4,7 +4,7 @@ Welcome to the Quest-Buddy repository! Quest-Buddy is a digital quest-book that 
 ## Getting started
 To get started as an user with Quest-Buddy, follow these steps:
 
-🔎. Go to https://www.quest-buddy.com/ 
+🔎. Go to https://www.quest-buddy.com/ <br>
 🤙. Create an account 
 🎯. Explore the app, learn tutorials and quest!
 💪. Improve both your skills in-game and irl 
