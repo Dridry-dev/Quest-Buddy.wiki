@@ -9,7 +9,7 @@ To get started as an user with Quest-Buddy, follow these steps:
 🎯. Explore the app, learn tutorials and quest! <br>
 💪. Improve both your skills in-game and irl. <br><br>
  
-To get started as an coder with Quest-Buddy, reed the Documentation and Contributing section.
+To get started as a coder with Quest-Buddy, reed the Contributing section or directly go [here](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation/Make-your-quest).
 
 ## Features
 Quest-Buddy includes the following features:
@@ -27,7 +27,7 @@ Here are the in-coming features :
 * More skins and quests on the shop.<br><br>
 
 ## Documentation
-Detailed documentation for Quest-Buddy can be found in the docs directory. This includes information on:
+Detailed documentation for Quest-Buddy can be found [here](https://github.com/Dridry-dev/Quest-Buddy/wiki/Documentation/Make-your-quest). This includes information on:
 
 * API documentation <br>
 * Usage examples <br>
